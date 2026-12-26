@@ -1,0 +1,5 @@
+G07 fit_rms_m=30.605 worst_day2_m=135.761 worst_day3_m=246.970 sunlight=2.161251e-08 bits=800be153125c18fb
+G13 fit_rms_m=33.626 worst_day2_m=98.035 worst_day3_m=174.293 sunlight=-7.898831e-09 bits=4abe0dcfc0741df6
+G19 fit_rms_m=30.846 worst_day2_m=123.389 worst_day3_m=194.592 sunlight=1.094658e-07 bits=57714f66a80d1643
+G25 fit_rms_m=36.268 worst_day2_m=83.839 worst_day3_m=140.373 sunlight=5.816027e-08 bits=2117f2d70bd65f69
+G31 fit_rms_m=34.334 worst_day2_m=83.680 worst_day3_m=116.628 sunlight=9.540372e-08 bits=271fd34bc9da0e7b
