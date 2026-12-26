@@ -19,7 +19,7 @@ pins (`ran: check ...`) come from an `Assay` commit or a pinned `check.py`
 SHA-256 hash on the same line. When several pins are listed, read the folder's
 README/RECEIPT for which is which.
 
-43 results: 12 rerunnable, 19 commit only, 12 not rerunnable.
+44 results: 13 rerunnable, 19 commit only, 12 not rerunnable.
 
 - `analogue-hawking/2026-12-02/` | ran: not rerunnable | rerun: not recorded
 - `analogue-hawking/2026-12-09-ounce-core/` | ran: `3759bf0` | rerun: `env -i PATH=/usr/bin OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_CORETYPE=ARMV8 PYTHONDONTWRITEBYTECODE=1 HOME=/tmp ounce-core run-elf ~/hawking-rootfs/usr/bin/python3.12 --cpu=<interpreter|tier3|tier4> --root=~/hawking-rootfs --deterministic --inherit-env --max-insns=1000000000000 -- /work/ounce_twa_small.py > out_<engine>.txt`
@@ -56,6 +56,7 @@ README/RECEIPT for which is which.
 - `skeptic/2026-12-10-preadv2/` | ran: not rerunnable | rerun: not recorded
 - `skeptic/rebuild-2026-12-14/` | ran: not rerunnable | rerun: `python3 scripts/rebuild_skeptic_elfs.py --zig /path/to/zig-aarch64-macos-0.17.1 --check`
 - `spacetrack-sgp4/2026-12-02/` | ran: `61904a5`, `0b58f11` | rerun: `./run.sh`
+- `surface-code-recheck/2026-12-26/` | ran: `65369cb7709803513a0faf1ade4acb6662561844` | rerun: `./run.sh`
 - `sve-math/2026-12-26/` | ran: `aa4cf269285b51af521cb5261e5fe10068916c72`, `caaab500c7de14446ed63926745b093415ff5635` | rerun: not recorded
 - `sve-programs/2026-12-26/` | ran: `fa61e455ca42669f40888762ed77380636d2d3dc`, `85419f80c42025097c8dda11740e5c29370e8aae` | rerun: not recorded
 - `sve-programs/2026-12-26-armv9/` | ran: `22ac83fb9ec4836aba7f222ab8638f6a4c197ef6`, `cf106a91c78b1406a97cd238ce781d37310a1512` | rerun: not recorded

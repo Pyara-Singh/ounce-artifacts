@@ -1,0 +1,9 @@
+experiments 130
+d=3 pym  e = 4.0152 +/- 0.0081 (12 points)
+d=3 corr e = 3.4979 +/- 0.0070 (12 points)
+d=3 bm   e = 3.1203 +/- 0.0062 (12 points)  paper 3.118 +/- 0.025: within
+d=3 tn   e = 3.0279 +/- 0.0060 (12 points)  paper 3.028 +/- 0.023: within
+d=5 pym  e = 4.3622 +/- 0.0168 (12 points)
+d=5 corr e = 3.5965 +/- 0.0135 (12 points)
+d=5 bm   e = 3.0549 +/- 0.0113 (12 points)  paper 3.056 +/- 0.015: within
+d=5 tn   e = 2.9135 +/- 0.0107 (12 points)  paper 2.914 +/- 0.016: within

@@ -1,0 +1,12 @@
+Sources of the data used here
+-----------------------------
+Google Quantum AI Team, "Data for 'Suppressing quantum errors by scaling a surface code logical qubit'", Zenodo, 2022,
+https://doi.org/10.5281/zenodo.6804040, licence CC BY 4.0.
+Paper: Google Quantum AI, "Suppressing quantum errors by scaling a surface code logical qubit", Nature 614, 676-681
+(2023), https://doi.org/10.1038/s41586-022-05434-1.
+
+The archive is not stored in this folder: run.sh downloads it and checks its sha256. predictions_and_report.txt holds
+this run's own decoder predictions and counts taken over the archive's published results.
+
+Software: stim (https://github.com/quantumlib/Stim) and PyMatching (https://github.com/oscarhiggott/PyMatching),
+both Apache-2.0.

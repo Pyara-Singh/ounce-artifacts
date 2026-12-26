@@ -1,0 +1,29 @@
+Recheck of Google's surface-code data inside ounce-core, 26 Dec 2026. Agent run on Linux x86-64 (not independent).
+Data: Zenodo 6804040; not stored here (CITATION.txt).
+
+Verify the files:
+  sed -n '/^sha256 of every/,$p' MANIFEST.txt | tail -n +2 | sha256sum -c -
+
+sha256 of every file in this folder except this one:
+72913e4becce2b68dcfab47b9287357900a9a60837e23934ed227794b4ab6790  CITATION.txt
+ed633aeb5a62b5fc54a04d81d79a7624baa53723365f18f7f127465b09622381  PROVENANCE.md
+2eab822bc196939145a7451a1407d7e8a6bb20cc445e2d0d16f863240cf8c658  RESULTS.md
+219672f5364fda32f5fc76b0378a50342680c7bc05aa97b3bd4e09744acd2d5e  all_surface.txt
+0300e1e3738fa9180e6040a425b09bad97a6a90524031b90de8c2191dd27917f  analyze.py
+313d5b8b65deb11aa949157abe83c315d591a912ed2075733e12ae055ba5ef03  build_aarch64.sh
+46f00f1d2e33dc186dc0a2724f2867fff78fedc3015598631238e5fe755ad527  decode.py
+ef4c5421512c2ccbfe2bff9ce9ae79d86681b132379c2d0b1947ee0ba7a5a153  extract.py
+4961657524d83ef3e6ff440404262af807df59d9a6ad0e6e377a96cc719f8e12  m2d_check.py
+3d727d264d98b1f3f2378855b22d4cde4cae9bab26ed8c5ce37bb87a3e5e8564  optimum_check.txt
+73e9057f53596e15fbc28be0076ed2b654347416878540ea98d4fa204ea4a3b4  paper_check.py
+9745b453df38eaecd2ef37bcad10eeeb4c1a673b5ddc00e47274badb0fbffa4b  paper_numbers.txt
+422100b7b783d990edab73965477ea91e09e128370b7ec5e5d44f5e7e12a3d4d  predictions_and_report.txt
+6c8e430d3fb34ed00b0f71cd8bec72a39fa4f18345ab4f52026cebeadb6a11ec  raw_data_check.txt
+6cf22972f5f4de7a2fc0ff6bf2e2b48b26d8501e7cfafa6223492bcd62459e20  rule.md
+8e67de074997d2aaa10261353d1a1f79934c7ea88ba9029ac1dd0f9e5ce5957d  run.sh
+d1e3bcc310856995661bcaba9c415be441b5d508bc732f3d827797bc49bf8416  sha256-downloads.txt
+79d96c94a120698b1b83f1f3a0c378822a037c13dbf4d221fc9468da48eaf8f8  sha256-wheels-aarch64.txt
+b7cbbe152a02c495d4d4269559bfc459a28e8dde58eaf9e867c17fed8e9a99be  tie.py
+bf47f7f0f5d7acb229d450290ccc0ed9a0f41a418a1dfc631a32b6d1a92df4e9  tie.txt
+ca3c0600c49f8c8604c602ff5e22792a2ce2dd5997c1881692e4b0c7621a48c9  tier3.txt
+ba882019a66571523f8c1d8786653166a863a678f90b7d3786a1fa1ef627c71d  verify_opt.py
