@@ -35,7 +35,11 @@ Each output line ends in a hash of every computed position, so identical lines m
 | --- | --- | --- |
 | native x86-64, Python 3.13.18 | 32 (the recorded values, `native_x86_64.txt`) | |
 | `qemu-aarch64` 8.2.2, aarch64 Python 3.12.3 | G07, G13, G19, G25, G31 | identical |
-| `ounce-core` Tier-3, commit 65369cb7709803513a0faf1ade4acb6662561844 | G01, G07, G13, G19, G25, G31 | identical |
+| `ounce-core` Tier-3, commit 65369cb7709803513a0faf1ade4acb6662561844, on x86-64 | 32 (`ounce_tier3.txt`) | identical |
+| native and `ounce-core` on an Arm64 machine (GitHub `ubuntu-24.04-arm`, run 52002415975) | G01, G07 | identical |
+
+The 32 `ounce-core` lines come from four runs: the first two were stopped by a time limit after 13 satellites each,
+and the other six were run afterwards. The Arm64 runner has a different build of `python3.12` than the one recorded.
 
 ## Limits
 - The input orbits are IGS's solutions computed from ground-station tracking, not the raw ranges.
