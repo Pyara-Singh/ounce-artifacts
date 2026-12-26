@@ -1,0 +1,4 @@
+shots examined 5320
+near_tie(<1e-3) 13
+published_class_is_heavier 5307
+w(published class) - w(my class): min 0.000256758 p10 0.0418236 median 0.295281 p90 0.880919 max 2.99297
