@@ -1,0 +1,7 @@
+Programs: lz4, zstd, zlib (minigzip), xxHash (xxhsum), SQLite and Lua, built statically for Arm SVE from the commits
+pinned in ounce-core's docs/verify/differential.json, by gcc 13.3.0 (armv8.2-a+sve and armv9-a) and clang 18.1.3
+(armv9-a).
+Inputs: the runner's own /usr/bin/python3, the GPL-3 text in /usr/share/common-licenses, its time zone table
+(zone1970.tab, comment lines removed), and the test scripts that come with Lua. SHA-256 of the first three are in the
+results files. No program source or input data is stored here.
+Run on ounce-core commit 22ac83fb9ec4836aba7f222ab8638f6a4c197ef6; the runner built GitHub's test merge cf106a9, which has the same files.
