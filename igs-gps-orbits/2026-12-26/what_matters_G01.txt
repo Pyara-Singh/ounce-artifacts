@@ -1,0 +1,6 @@
+G01 fit_rms_m=33.780 worst_day2_m=106.369 worst_day3_m=202.492 sunlight=1.002488e-07 bits=34286e5308e6178b
+G01 after one day, a perfectly round Earth alone: off by up to 12675.047 m
+G01 after one day, + the Earth's bulge (J2): off by up to 1426.129 m
+G01 after one day, + the lumps in Earth's gravity, to 4x4: off by up to 1636.375 m
+G01 after one day, + the Sun and the Moon: off by up to 312.504 m
+G01 after one day, + the push of sunlight (all): off by up to 42.928 m

@@ -1,0 +1,32 @@
+name: Rerun GPS orbits on Arm
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'igs-gps-orbits/**'
+      - '.github/workflows/igs-gps-orbits-arm.yml'
+permissions:
+  contents: read
+jobs:
+  rerun:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Build ounce-core at the recorded commit
+        run: |
+          git init -q ../ounce-core
+          git -C ../ounce-core fetch -q --depth 1 https://github.com/hffgzktbcc-blip/ounce-core 65369cb7709803513a0faf1ade4acb6662561844
+          git -C ../ounce-core checkout -q FETCH_HEAD
+          cargo build --release --locked --manifest-path ../ounce-core/Cargo.toml
+      - name: Run two satellites natively and under ounce-core
+        run: |
+          OUNCE_CORE="$PWD/../ounce-core/target/release/ounce-core" SATS=G01,G07 WORK="$RUNNER_TEMP/out" \
+            bash igs-gps-orbits/2026-12-26/run.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: always()
+        with:
+          name: igs-gps-orbits-arm
+          path: ${{ runner.temp }}/out

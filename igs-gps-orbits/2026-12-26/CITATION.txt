@@ -1,0 +1,14 @@
+Sources of the data used here
+-----------------------------
+GPS orbits: IGS rapid combined orbits (SP3), 17, 18 and 19 December 2026, from the International GNSS Service,
+served by the Federal Agency for Cartography and Geodesy (BKG), https://igs.bkg.bund.de.
+Cite: Johnston, G., Riddell, A., Hausler, G. (2017). The International GNSS Service. In: Teunissen, P.J.G.,
+Montenbruck, O. (eds), Springer Handbook of Global Navigation Satellite Systems, 967-982.
+
+Earth gravity field: EGM96. Lemoine, F.G. et al. (1998). The Development of the Joint NASA GSFC and NIMA
+Geopotential Model EGM96. NASA/TP-1998-206861. File served by ICGEM, https://icgem.gfz.de
+(Ince, E.S. et al. (2019), Earth Syst. Sci. Data 11, 647-674).
+
+Neither data set is stored in this folder. run.sh downloads them and checks their sha256.
+
+Method: Montenbruck, O. and Gill, E. (2000). Satellite Orbits. Springer.
