@@ -1,0 +1,3 @@
+The programs timed are built by ounce-core's harnesses from these open-source projects, at the commits pinned in
+ounce-core docs/verify/differential.json: xxHash, LZ4, SQLite, Lua, zlib, cJSON, QuickJS, wasm3, Monocypher and
+BLAKE3. Reference emulator: QEMU user mode (https://www.qemu.org). No third-party source or binary is stored here.
