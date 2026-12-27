@@ -47,6 +47,14 @@ the release binaries.
 - **One failure:** wasm3 under native mode on arm64 exited 1 in all 3 runs with output that differs from the real
   processor's. Every other engine and program printed the same output as the reference.
 
+## Why wasm3 failed
+
+Found afterwards, on x86-64, with an arm64 build of the same commit run under qemu 8.2.2: it printed the same wrong
+output hash as the Arm runner. Native mode gives `mmap` one fixed 1 GiB address range. wasm3 reserves at least 8 GiB
+of untouched address space for a module's memory, so every attempt is refused and it stops with
+`memory allocation failed`. With the range temporarily widened to 2 TiB in a local build, the output matched the
+reference exactly (sha256 `33536c8f3564`). The change was not kept.
+
 Full tables with memory use and output hashes are in `x86-64/RESULTS.md` and `arm64/RESULTS.md`; every timed run is
 in `results.json`. The workflow reports its source tree as dirty. `run.sh` repeats the timing on your own machine. Shared cloud runners: treat small differences as
 noise.
