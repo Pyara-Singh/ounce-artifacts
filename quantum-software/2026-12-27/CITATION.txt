@@ -1,0 +1,11 @@
+Sources of the programs and data used here
+------------------------------------------
+Cirq 1.8.0 and ReCirq (commit ccbc0b1c), https://github.com/quantumlib, Apache-2.0.
+OpenFermion 1.8.1, https://github.com/quantumlib/OpenFermion, Apache-2.0.
+pennylane-cirq 0.44.0, https://github.com/PennyLaneAI/pennylane-cirq, Apache-2.0.
+Microsoft Quantum Development Kit 1.35.0 (commit 45be30b8), https://github.com/microsoft/qdk, MIT.
+Stim and PyMatching, https://github.com/quantumlib/Stim and https://github.com/oscarhiggott/PyMatching, Apache-2.0.
+Google Quantum AI, "Data for 'Quantum error correction below the surface code threshold'", Zenodo record 13273331,
+licence CC BY 4.0. Paper: Nature 638, 920 (2025), https://doi.org/10.1038/s41586-024-08449-y.
+
+None of those sources or data are stored in this folder. outputs.tar.gz holds what the programs printed.

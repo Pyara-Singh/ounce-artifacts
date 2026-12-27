@@ -1,0 +1,21 @@
+import random, numpy as np, hashlib
+def state(tag):
+    s = np.random.get_state()
+    print(tag, hashlib.sha256(s[1].tobytes()).hexdigest()[:12], s[2], hash(random.getstate()) & 0xffffffff)
+np.random.seed(1234); random.seed(1234)
+state("seeded")
+print(np.random.random(4).tolist())
+np.random.seed(1234)
+state("reseeded")
+import cirq
+state("after import cirq")
+q = cirq.GridQubit(0, 0)
+c = cirq.Circuit(cirq.X(q) ** 0.5, cirq.measure(q, key="m"))
+sim = cirq.Simulator()
+state("before run")
+r = sim.run(c, repetitions=20)
+state("after run")
+print(r)
+np.random.seed(1234)
+sv = cirq.final_state_vector(c[:-1])
+print([complex(x) for x in sv], (abs(sv)**2).tolist())
