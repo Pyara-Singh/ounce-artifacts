@@ -12,11 +12,11 @@ for m in $(find . -path './.git' -prune -o -name 'MANIFEST.txt' -print | sort); 
   case "$base" in
     [0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]*)
       count=$((count + 1))
-      if ! grep -Fq "$dir/" SITEMAP.md; then
+      if ! grep -Fq "]($dir/)" SITEMAP.md; then
         echo "MISSING from SITEMAP.md: $dir/"
         fail=1
       fi
-      if ! grep -Fq "$dir/" README.md; then
+      if ! grep -Fq "]($dir/)" README.md; then
         echo "MISSING from README.md: $dir/"
         fail=1
       fi
