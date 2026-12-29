@@ -1,0 +1,9 @@
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: /tmp/claude-0/s/367204528660/scratchpad/repro.vw2S/paper/venv/bin/python -m pip install --upgrade pip
+host: Linux x86_64; ounce-core: /tmp/claude-0/s/367204528660/scratchpad/repro.vw2S/paper/ounce-core; zig: 0.17.1
+interpreter output sha256 dd769a0d9bc152361bd59ace53d695a388e7a7e780b941c9c859826b90e717ac
+tier3 output sha256 dd769a0d9bc152361bd59ace53d695a388e7a7e780b941c9c859826b90e717ac
+tier4 output sha256 dd769a0d9bc152361bd59ace53d695a388e7a7e780b941c9c859826b90e717ac
+real-chip comparison: SKIPPED, this machine cannot run the ARM64 program itself; compared with the recorded hash only
+MATCH: Paper Check RECOVERY, 3 engines, output sha256 dd769a0d9bc152361bd59ace53d695a388e7a7e780b941c9c859826b90e717ac (the paper's two death percentages reproduce; its age-adjusted headline was not checked)

@@ -1,0 +1,15 @@
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: /tmp/claude-0/s/367204528660/scratchpad/repro.vw2S/tcc/venv/bin/python -m pip install --upgrade pip
+host: Linux x86_64; ounce-core: /tmp/claude-0/s/367204528660/scratchpad/repro.vw2S/tcc/ounce-core; zig: 0.17.1
+real-chip comparison: SKIPPED, reference is the recorded hash
+host: Linux x86_64; ounce-core: v1.3.0; zig: 0.17.1; reference: the recorded hash; work: /tmp/claude-0/s/367204528660/scratchpad/repro.vw2S/tcc/tcc
+TinyCC at 79ba990875c3c316f8cd06672896063e38f40887
+tcc.elf sha256 3efff514c5235cb5cb239d2aca40edf9e92ccc847967f80fe47a764cb39ea2cf
+command: tcc -nostdinc -Ilib/tcc/include -Iinc/musl -Isrc -DONE_SOURCE=1 -c src/tcc.c -o /tmp/ounce-tcc-selfhost.o
+interpreter rc=0 bytes=902626 time=4s identical [run-elf] engine=Interpreter instructions=144808384 syscalls=935
+tier3 rc=0 bytes=902626 time=3s identical [run-elf] engine=Tier-3 instructions=144808384 syscalls=935
+tier4 rc=0 bytes=902626 time=9s identical [run-elf] engine=Tier-4 instructions=144808384 syscalls=935
+object sha256: f45e541e1b083699eb865b3b4fcf4d6c39e279febac3f25f1b4f07b9ef8b4447
+RESULT: TinyCC 79ba990875c3c316f8cd06672896063e38f40887 compiled itself (902626-byte AArch64 object) identically on interpreter, Tier-3 and Tier-4 and the recorded hash
+MATCH: TinyCC compiled itself on 3 engines, object sha256 f45e541e1b083699eb865b3b4fcf4d6c39e279febac3f25f1b4f07b9ef8b4447

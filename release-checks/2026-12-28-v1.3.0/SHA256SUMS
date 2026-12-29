@@ -1,0 +1,12 @@
+80878ca50aeb0304329e6c7d05c99c46fdc8c9519f5f046ba07eefdcb37d4b13  ounce-core-linux-arm64.tar.gz
+e0e63b0e9ef5425a7112be714ec55612a322b80b2e4167b969ffb01e9ba1d43b  ounce-core-linux-x86_64.tar.gz
+33f53bdbd9dd3144356c84837c19488bdd99496417c7961a736591acbbafb853  ounce-core-macos-arm64.tar.gz
+2f792b0e9bd2852e7b66a60d07952bd3b7150d133f09fee69fe99d4fe72d0a9c  ounce-core-macos-x86_64.tar.gz
+b35837aa7b5d088f78eee87fb4d0d27de41a67387d623619a8477402ca67807f  ounce-core-windows-arm64.zip
+154ed304cd0f60409ae2f9be7ed1e3fd1042d4ea14a2956702d07b4a2e88c725  ounce-core-windows-x86_64.zip
+5896fdcec56e156b9ba5f2073028d7d5b16774ea61926675a39505fdf841fe88  ounce-core-aarch64-apple-darwin.spdx.json
+1c2402a7bdcdeb372669a610b46401289ff7fc03525fb6ff7a2174a55543422b  ounce-core-aarch64-pc-windows-msvc.spdx.json
+f1937406c0f64193132cfdbd318f73938a944cec52f22576d38ef9427a8b8680  ounce-core-aarch64-unknown-linux-gnu.spdx.json
+5748e91808d62b0563436c955fde0debe44e48d3c474f927d630df473882a964  ounce-core-x86_64-apple-darwin.spdx.json
+fc616afb4170dec8ae18ef94163a6d498af4f5a487f98c636251244515d265cf  ounce-core-x86_64-pc-windows-msvc.spdx.json
+69f4d06dd626ee89e41a6b6d30f7d62acacc5c9b0a6e5d0e0cb694020afaae4e  ounce-core-x86_64-unknown-linux-gnu.spdx.json
