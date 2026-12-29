@@ -1,0 +1,4 @@
+TinyCC compiles itself, interpreter: v1.2.0 4.46 s  v1.3.0 4.28 s  (+4% less time)  results {(0, 'f45e541e1b')} {(0, 'f45e541e1b')}
+TinyCC compiles itself, tier3: v1.2.0 3.91 s  v1.3.0 3.28 s  (+16% less time)  results {(0, 'f45e541e1b')} {(0, 'f45e541e1b')}
+TinyCC compiles itself, tier4: v1.2.0 12.46 s  v1.3.0 11.33 s  (+9% less time)  results {(0, 'f45e541e1b')} {(0, 'f45e541e1b')}
+1,000 threads (once_cell stress), tier3: v1.2.0 58.88 s  v1.3.0 19.31 s  (+67% less time)  results {(0, '2689367b20')} {(0, '2689367b20')}
