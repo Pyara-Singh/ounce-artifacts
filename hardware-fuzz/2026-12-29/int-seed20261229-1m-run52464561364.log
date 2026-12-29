@@ -1,0 +1,158 @@
+seed=20261229 words=1000000 host=Linux aarch64 family=int strict-unimplemented
+== host vs tier3
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd49
+fuzz_host seed=20261229 words=1000000 executed=350297 undefined(SIGILL)=649472 faulted(SIGSEGV/SIGBUS)=0 skipped(K)=231
+--- fuzz-replay summary ---
+engine:                         Tier3
+host executed (not SIGILL):     350297
+host UNDEFINED (SIGILL):        649472
+emulator unimplemented:         1839 (67 classes)
+emulator other errors:          0
+emulator executed:              348458
+  distinct classes executed:    10353
+  exact match (X,V,NZCV,QC):    348458
+  MISMATCH:                     0 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+host skipped, not run (int-nondeterministic: 231): 231
+emulator runs a word the host calls UNDEFINED: 0
+unimplemented classes (class = word & 0xFFE0FC00: count, example):
+  0x9ac00000     45 0x9ac401ce
+  0xd1a01000     40 0xd1ad10b6
+  0xd1a02400     40 0xd1bf24c7
+  0xd1802000     39 0xd19c21b5
+  0xd1802c00     39 0xd1952e31
+  0x9ac01400     38 0x9adf179e
+  0xd1a03400     36 0xd1b034d8
+  0x91803400     35 0x919835be
+  0xbac00000     35 0xbace011f
+  0xd1a00000     35 0xd1a6000a
+  0xd1a00800     34 0xd1ac092f
+  0x91a01c00     33 0x91b01d27
+  0x91a02400     33 0x91b82685
+  0x91a02c00     33 0x91be2cb6
+  0x91803c00     32 0x91863cf2
+  0x91a00c00     32 0x91bc0f33
+  0xd1a01c00     32 0xd1ae1de9
+  0x91800000     31 0x918202c9
+  0xd1800000     31 0xd18a00c6
+  0xd1801400     31 0xd1901796
+  0x91800400     30 0x91910434
+  0x91803000     30 0x919e3192
+  0x91803800     30 0x91833b5a
+  0x91800c00     29 0x91850d7d
+  0x91802000     29 0x9185229a
+  0x91802400     29 0x91832756
+  0x91a01000     29 0x91b913d2
+  0x91a03800     29 0x91a338b6
+  0xd1800800     29 0xd18f0832
+  0xd1801800     29 0xd1981850
+  0x91a01800     28 0x91ac1815
+  0xd1801c00     28 0xd1841d25
+  0x91a02000     27 0x91b02031
+  0xd1803800     27 0xd18b3a80
+  0xd1a01800     27 0xd1b71904
+  0x91800800     26 0x918809b2
+  0xd1a00400     26 0xd1bd050a
+  0xd1a02000     26 0xd1a1224b
+  0x91801c00     25 0x91921ecf
+  0x91802c00     25 0x918e2ca3
+  0x91a00400     25 0x91b004ed
+  0x91a00800     24 0x91bf0b1a
+  0x91a01400     24 0x91a216b4
+  0x91a02800     24 0x91b22a0d
+  0xd1800c00     24 0xd19d0c14
+  0xd1803400     24 0xd19336e8
+  0xd1a00c00     24 0xd1a10f26
+  0xd1a03800     24 0xd1a43b8a
+  0x91801800     23 0x91801865
+  0x91a03c00     23 0x91bd3eeb
+  0xd1800400     23 0xd18a0426
+  0xd1803c00     23 0xd1913dfa
+  0xd1a01400     23 0xd1aa1648
+  0xd1802800     22 0xd1852b7b
+  0xd1a02800     22 0xd1af2980
+  0x91a03000     21 0x91a530ef
+  0x91a03400     21 0x91a4353a
+  0xd1a03c00     21 0xd1b43d19
+  0x91801400     20 0x919e17c7
+  0x91a00000     20 0x91bc0056
+--strict-unimplemented: emulator unimplemented 1839 counts as a failure
+== host vs tier4
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd49
+fuzz_host seed=20261229 words=1000000 executed=350297 undefined(SIGILL)=649472 faulted(SIGSEGV/SIGBUS)=0 skipped(K)=231
+--- fuzz-replay summary ---
+engine:                         Tier4
+host replay: words where Tier-4 ran >=1 native insn (the svc wrapper counts): 348458
+host executed (not SIGILL):     350297
+host UNDEFINED (SIGILL):        649472
+emulator unimplemented:         1839 (67 classes)
+emulator other errors:          0
+emulator executed:              348458
+  distinct classes executed:    10353
+  exact match (X,V,NZCV,QC):    348458
+  MISMATCH:                     0 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+host skipped, not run (int-nondeterministic: 231): 231
+emulator runs a word the host calls UNDEFINED: 0
+unimplemented classes (class = word & 0xFFE0FC00: count, example):
+  0x9ac00000     45 0x9ac401ce
+  0xd1a01000     40 0xd1ad10b6
+  0xd1a02400     40 0xd1bf24c7
+  0xd1802000     39 0xd19c21b5
+  0xd1802c00     39 0xd1952e31
+  0x9ac01400     38 0x9adf179e
+  0xd1a03400     36 0xd1b034d8
+  0x91803400     35 0x919835be
+  0xbac00000     35 0xbace011f
+  0xd1a00000     35 0xd1a6000a
+  0xd1a00800     34 0xd1ac092f
+  0x91a01c00     33 0x91b01d27
+  0x91a02400     33 0x91b82685
+  0x91a02c00     33 0x91be2cb6
+  0x91803c00     32 0x91863cf2
+  0x91a00c00     32 0x91bc0f33
+  0xd1a01c00     32 0xd1ae1de9
+  0x91800000     31 0x918202c9
+  0xd1800000     31 0xd18a00c6
+  0xd1801400     31 0xd1901796
+  0x91800400     30 0x91910434
+  0x91803000     30 0x919e3192
+  0x91803800     30 0x91833b5a
+  0x91800c00     29 0x91850d7d
+  0x91802000     29 0x9185229a
+  0x91802400     29 0x91832756
+  0x91a01000     29 0x91b913d2
+  0x91a03800     29 0x91a338b6
+  0xd1800800     29 0xd18f0832
+  0xd1801800     29 0xd1981850
+  0x91a01800     28 0x91ac1815
+  0xd1801c00     28 0xd1841d25
+  0x91a02000     27 0x91b02031
+  0xd1803800     27 0xd18b3a80
+  0xd1a01800     27 0xd1b71904
+  0x91800800     26 0x918809b2
+  0xd1a00400     26 0xd1bd050a
+  0xd1a02000     26 0xd1a1224b
+  0x91801c00     25 0x91921ecf
+  0x91802c00     25 0x918e2ca3
+  0x91a00400     25 0x91b004ed
+  0x91a00800     24 0x91bf0b1a
+  0x91a01400     24 0x91a216b4
+  0x91a02800     24 0x91b22a0d
+  0xd1800c00     24 0xd19d0c14
+  0xd1803400     24 0xd19336e8
+  0xd1a00c00     24 0xd1a10f26
+  0xd1a03800     24 0xd1a43b8a
+  0x91801800     23 0x91801865
+  0x91a03c00     23 0x91bd3eeb
+  0xd1800400     23 0xd18a0426
+  0xd1803c00     23 0xd1913dfa
+  0xd1a01400     23 0xd1aa1648
+  0xd1802800     22 0xd1852b7b
+  0xd1a02800     22 0xd1af2980
+  0x91a03000     21 0x91a530ef
+  0x91a03400     21 0x91a4353a
+  0xd1a03c00     21 0xd1b43d19
+  0x91801400     20 0x919e17c7
+  0x91a00000     20 0x91bc0056
+--strict-unimplemented: emulator unimplemented 1839 counts as a failure
