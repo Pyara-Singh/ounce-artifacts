@@ -1,0 +1,39 @@
+seed=20261229 words=1000000 host=Linux aarch64 family=excl
+read-write page: no signal, status 1
+read-only  page: signal 11 (SIGSEGV)
+no-access  page: signal 11 (SIGSEGV)
+== host vs tier3
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd49
+fuzz_host seed=20261229 words=1000000 executed=1169827 undefined(SIGILL)=0 faulted(SIGSEGV/SIGBUS)=80173 skipped(K)=0 exclusive-pairs=250000
+--- fuzz-replay summary ---
+engine:                         Tier3
+host executed (not SIGILL):     1250000
+host UNDEFINED (SIGILL):        0
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              1169827
+  distinct classes executed:    272
+  exact match (X,V,NZCV,QC):    1169827
+  MISMATCH:                     0 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+memory cases compared (X, V, NZCV, data window): 1169827, with the data window or registers differing: 0
+host faulted (SIGSEGV/SIGBUS on a guard page): 80173 (emulator also faulted 80173, emulator ran the word 0, rest unimplemented or errors)
+emulator runs a word the host calls UNDEFINED: 0
+== host vs tier4
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd49
+fuzz_host seed=20261229 words=1000000 executed=1169827 undefined(SIGILL)=0 faulted(SIGSEGV/SIGBUS)=80173 skipped(K)=0 exclusive-pairs=250000
+--- fuzz-replay summary ---
+engine:                         Tier4
+host replay: words where Tier-4 ran >=1 native insn (the svc wrapper counts): 1169827
+host executed (not SIGILL):     1250000
+host UNDEFINED (SIGILL):        0
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              1169827
+  distinct classes executed:    272
+  exact match (X,V,NZCV,QC):    1169827
+  MISMATCH:                     0 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+memory cases compared (X, V, NZCV, data window): 1169827, with the data window or registers differing: 0
+host faulted (SIGSEGV/SIGBUS on a guard page): 80173 (emulator also faulted 80173, emulator ran the word 0, rest unimplemented or errors)
+emulator runs a word the host calls UNDEFINED: 0

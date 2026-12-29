@@ -1,0 +1,38 @@
+seed=20261213 words=5000 host=Linux aarch64 family=sve
+== host vs tier3
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd49
+fuzz_host seed=20261213 words=5000 executed=2515 undefined(SIGILL)=2482 faulted(SIGSEGV/SIGBUS)=0 skipped(K)=3
+--- fuzz-replay summary ---
+engine:                         Tier3
+host executed (not SIGILL):     2515
+host UNDEFINED (SIGILL):        2482
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              2515
+  distinct classes executed:    1380
+  exact match (X,V,NZCV,QC):    2515
+  MISMATCH:                     0 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+host SVE vector length (bytes): 16
+predicate cases compared (P0-P15 as well): 2515, with a predicate differing: 0
+host skipped, not run (sve-sp: 3): 3
+emulator runs a word the host calls UNDEFINED: 0
+== host vs tier4
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd49
+fuzz_host seed=20261213 words=5000 executed=2515 undefined(SIGILL)=2482 faulted(SIGSEGV/SIGBUS)=0 skipped(K)=3
+--- fuzz-replay summary ---
+engine:                         Tier4
+host replay: words where Tier-4 ran >=1 native insn (the svc wrapper counts): 2515
+host executed (not SIGILL):     2515
+host UNDEFINED (SIGILL):        2482
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              2515
+  distinct classes executed:    1380
+  exact match (X,V,NZCV,QC):    2515
+  MISMATCH:                     0 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+host SVE vector length (bytes): 16
+predicate cases compared (P0-P15 as well): 2515, with a predicate differing: 0
+host skipped, not run (sve-sp: 3): 3
+emulator runs a word the host calls UNDEFINED: 0

@@ -1,0 +1,46 @@
+seed=20261229 words=1000000 host=Linux aarch64 family=sve
+== host vs tier3
+MISMATCH 04fc7130 nzcv_in=5 fpcr=0x0
+    v16: host 0x00000000000000007fffffffffffffff emu 0x00000000000000008000000000000000
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd84
+fuzz_host seed=20261229 words=1000000 executed=505566 undefined(SIGILL)=494243 faulted(SIGSEGV/SIGBUS)=0 skipped(K)=191
+--- fuzz-replay summary ---
+engine:                         Tier3
+host executed (not SIGILL):     505566
+host UNDEFINED (SIGILL):        494243
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              505566
+  distinct classes executed:    2387
+  exact match (X,V,NZCV,QC):    505565
+  MISMATCH:                     1 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+host SVE vector length (bytes): 16
+predicate cases compared (P0-P15 as well): 505566, with a predicate differing: 0
+host skipped, not run (ffr: 7, sve-sp: 184): 191
+emulator runs a word the host calls UNDEFINED: 0
+mismatching classes (class = word & 0xFFE0FC00: count, example):
+  0x04e07000      1 0x04fc7130
+== host vs tier4
+MISMATCH 04fc7130 nzcv_in=5 fpcr=0x0
+    v16: host 0x00000000000000007fffffffffffffff emu 0x00000000000000008000000000000000
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd84
+fuzz_host seed=20261229 words=1000000 executed=505566 undefined(SIGILL)=494243 faulted(SIGSEGV/SIGBUS)=0 skipped(K)=191
+--- fuzz-replay summary ---
+engine:                         Tier4
+host replay: words where Tier-4 ran >=1 native insn (the svc wrapper counts): 505566
+host executed (not SIGILL):     505566
+host UNDEFINED (SIGILL):        494243
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              505566
+  distinct classes executed:    2387
+  exact match (X,V,NZCV,QC):    505565
+  MISMATCH:                     1 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+host SVE vector length (bytes): 16
+predicate cases compared (P0-P15 as well): 505566, with a predicate differing: 0
+host skipped, not run (ffr: 7, sve-sp: 184): 191
+emulator runs a word the host calls UNDEFINED: 0
+mismatching classes (class = word & 0xFFE0FC00: count, example):
+  0x04e07000      1 0x04fc7130

@@ -1,0 +1,32 @@
+seed=20261229 words=1000000 host=Linux aarch64 family=branch
+== host vs tier3
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd49
+fuzz_host seed=20261229 words=1000000 executed=813316 undefined(SIGILL)=186684
+--- fuzz-replay summary ---
+engine:                         Tier3
+host executed (not SIGILL):     813316
+host UNDEFINED (SIGILL):        186684
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              813316
+  distinct classes executed:    38
+  exact match (X,V,NZCV,QC):    813316
+  MISMATCH:                     0 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+emulator runs a word the host calls UNDEFINED: 0
+== host vs tier4
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd49
+fuzz_host seed=20261229 words=1000000 executed=813316 undefined(SIGILL)=186684
+--- fuzz-replay summary ---
+engine:                         Tier4
+host replay: words where Tier-4 ran >=1 native insn (the svc wrapper counts): 813316
+host executed (not SIGILL):     813316
+host UNDEFINED (SIGILL):        186684
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              813316
+  distinct classes executed:    38
+  exact match (X,V,NZCV,QC):    813316
+  MISMATCH:                     0 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+emulator runs a word the host calls UNDEFINED: 0

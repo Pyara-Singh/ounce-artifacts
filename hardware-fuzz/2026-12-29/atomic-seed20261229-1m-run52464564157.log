@@ -1,0 +1,36 @@
+seed=20261229 words=1000000 host=Linux aarch64 family=atomic
+== host vs tier3
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd84
+fuzz_host seed=20261229 words=1000000 executed=456956 undefined(SIGILL)=506242 faulted(SIGSEGV/SIGBUS)=36802 skipped(K)=0
+--- fuzz-replay summary ---
+engine:                         Tier3
+host executed (not SIGILL):     493758
+host UNDEFINED (SIGILL):        506242
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              456956
+  distinct classes executed:    172
+  exact match (X,V,NZCV,QC):    456956
+  MISMATCH:                     0 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+memory cases compared (X, V, NZCV, data window): 456956, with the data window or registers differing: 0
+host faulted (SIGSEGV/SIGBUS on a guard page): 36802 (emulator also faulted 36802, emulator ran the word 0, rest unimplemented or errors)
+emulator runs a word the host calls UNDEFINED: 0
+== host vs tier4
+cpu: arch=aarch64 implementer=0x41 architecture=8 variant=0x0 part=0xd84
+fuzz_host seed=20261229 words=1000000 executed=456956 undefined(SIGILL)=506242 faulted(SIGSEGV/SIGBUS)=36802 skipped(K)=0
+--- fuzz-replay summary ---
+engine:                         Tier4
+host replay: words where Tier-4 ran >=1 native insn (the svc wrapper counts): 456956
+host executed (not SIGILL):     493758
+host UNDEFINED (SIGILL):        506242
+emulator unimplemented:         0 (0 classes)
+emulator other errors:          0
+emulator executed:              456956
+  distinct classes executed:    172
+  exact match (X,V,NZCV,QC):    456956
+  MISMATCH:                     0 (0 with QC wrong)
+  FPSR exception flags (IOC DZC OFC UFC IXC IDC) differ on matching results: 0
+memory cases compared (X, V, NZCV, data window): 456956, with the data window or registers differing: 0
+host faulted (SIGSEGV/SIGBUS on a guard page): 36802 (emulator also faulted 36802, emulator ran the word 0, rest unimplemented or errors)
+emulator runs a word the host calls UNDEFINED: 0
