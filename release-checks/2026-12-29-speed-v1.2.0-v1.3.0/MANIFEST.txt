@@ -1,0 +1,5 @@
+# sha256 of every file here. ounce-core v1.2.0 and v1.3.0 timings, 29 December 2026.
+87b62cc3b2da41b602f79dd8043ef934ac8e8937a2f405839429e199e6c3428a  PROVENANCE.md
+793eb065242fb26befdfd00d0cf2a4aad19071d84ab0f3d6d2643d82dbf0f799  README.md
+af755308e24d1d535a4337c6abd09f29a9ae6ebfcc1442033ef033355998ccb4  timings.log
+4ce58c89c9fc145e9343295cce9b7376a7323e12a315c214cc4fcf7864d39ce1  vsbench.py
